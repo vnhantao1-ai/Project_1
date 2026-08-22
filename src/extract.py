@@ -8,7 +8,3 @@ def extract(file_path):
         
         return customers
 
-customers = extract("data/raw/customers.csv")
-orders = extract("data/raw/orders.csv")
-products = extract("data/raw/products.csv")
-

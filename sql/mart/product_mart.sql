@@ -11,6 +11,3 @@ FROM dim_product AS dp
 JOIN fact_order AS fo
 ON dp.product_id = fo.product_id
 GROUP BY dp.product_name, dp.category;
-
-SELECT *
-FROM product_mart;

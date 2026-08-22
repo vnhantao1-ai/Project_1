@@ -8,6 +8,3 @@ CREATE OR REPLACE TABLE dim_product(
 INSERT INTO dim_product
 SELECT product_id,product_name,category,price
 FROM staging_products;
-
-SELECT *
-FROM dim_product;

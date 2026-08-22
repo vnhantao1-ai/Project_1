@@ -11,6 +11,3 @@ FROM dim_customer AS dc
 JOIN fact_order AS fo
 ON dc.customer_id = fo.customer_id
 GROUP BY dc.name, dc.city, dc.customer_id;
-
-SELECT *
-FROM customer_mart;

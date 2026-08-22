@@ -9,5 +9,3 @@ CREATE OR REPLACE TABLE dim_customer (
 INSERT INTO dim_customer
 SELECT customer_id, name, gender, city
 FROM staging_customers;
-
-SELECT * FROM dim_customer;

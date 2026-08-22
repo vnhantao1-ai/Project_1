@@ -29,6 +29,3 @@ SELECT o.order_id ,o.customer_id ,o.product_id ,o.quantity ,o.order_date,
 FROM dim_order AS o
 JOIN dim_product AS dp
 ON o.product_id = dp.product_id;
-
-SELECT *
-FROM fact_order;

@@ -12,6 +12,3 @@ FROM dim_product AS dp
 JOIN fact_order AS fo
 ON dp.product_id = fo.product_id
 GROUP BY fo.order_date, dp.product_name, dp.category, fo.quantity;
-
-SELECT *
-FROM sales_mart;

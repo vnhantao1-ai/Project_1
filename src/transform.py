@@ -1,4 +1,4 @@
-from extract import customers, orders, products
+
 def clean_customers_data(customers):
     seen_id = set()
     cleaned_list = []
@@ -28,7 +28,3 @@ def clean_orders_data(orders):
             cleaned_list.append(row)
 
     return cleaned_list
-
-clean_customers = clean_customers_data(customers)
-clean_orders = clean_orders_data(orders)
-clean_products = products
